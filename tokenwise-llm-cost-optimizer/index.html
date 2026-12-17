@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Estimate your LLM API spend and explore model cost-saving opportunities with TokenWise." />
+  <meta property="og:title" content="TokenWise — LLM Cost Optimizer" />
+  <meta property="og:description" content="Find a more cost-efficient model stack without guessing." />
+  <title>TokenWise — LLM Cost Optimizer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-mark">T</span><span>tokenwise<span class="brand-dot">.</span></span></a>
+    <nav><a href="#how-it-works">How it works</a><a href="#analyzer">Optimizer</a><a href="#methodology">Methodology</a></nav>
+    <a class="top-cta" href="#analyzer">Analyze my stack <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse"></span> LLM SPEND, MADE VISIBLE</div>
+        <h1>Make every<br><span>token count.</span></h1>
+        <p class="hero-text">Find the right model for every workload. Estimate your API spend, uncover practical savings, and build a smarter AI stack.</p>
+        <div class="hero-actions"><a class="button primary" href="#analyzer">Optimize my costs <span>→</span></a><a class="text-link" href="#how-it-works">See how it works <span>↓</span></a></div>
+        <div class="trust-row"><div class="avatar-stack"><i>◎</i><i>✳</i><i>⌘</i></div><span>Built for developers, founders & AI teams</span></div>
+      </div>
+      <div class="hero-visual">
+        <div class="visual-glow"></div>
+        <div class="preview-card">
+          <div class="preview-head"><div><span class="tiny-label">MONTHLY AI SPEND</span><strong>$4,820<span class="muted">.00</span></strong></div><span class="pill green">↓ 38.4%</span></div>
+          <div class="preview-chart"><div class="chart-grid"></div><svg viewBox="0 0 460 150" preserveAspectRatio="none"><defs><linearGradient id="area" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#9b8cff" stop-opacity=".35"/><stop offset="1" stop-color="#9b8cff" stop-opacity="0"/></linearGradient></defs><path d="M0 112 C40 100 48 75 90 86 S145 113 183 68 S240 78 274 46 S330 67 365 28 S420 48 460 12 L460 150 L0 150Z" fill="url(#area)"/><path d="M0 112 C40 100 48 75 90 86 S145 113 183 68 S240 78 274 46 S330 67 365 28 S420 48 460 12" fill="none" stroke="#a99bff" stroke-width="3" stroke-linecap="round"/></svg></div>
+          <div class="preview-foot"><span>Potential monthly savings</span><strong>$1,850</strong></div>
+        </div>
+        <div class="floating-chip chip-one"><span class="chip-icon">↘</span><span><b>Smarter routing</b><small>Lower cost per request</small></span></div>
+        <div class="floating-chip chip-two"><span class="chip-icon violet">✳</span><span><b>Model alternatives</b><small>Compare before you switch</small></span></div>
+      </div>
+      <div class="hero-bottom"><span>01 / OPTIMIZE YOUR AI STACK</span><span>LESS SPEND. SAME OUTCOME.</span></div>
+    </section>
+
+    <section class="how section" id="how-it-works">
+      <div class="section-kicker">A CLEARER WAY TO OPTIMIZE</div>
+      <div class="section-heading"><h2>From usage to<br><span>understanding.</span></h2><p>No spreadsheets. No guesswork. Just a clear view of where your LLM budget goes — and where it could work harder.</p></div>
+      <div class="steps">
+        <article><span class="step-no">01</span><div class="step-icon">⌁</div><h3>Describe your workload</h3><p>Add the models, request volumes, and token usage behind your AI features.</p></article>
+        <article><span class="step-no">02</span><div class="step-icon">◈</div><h3>Explore your options</h3><p>Compare lower-cost models and estimate the impact of caching, batching, and routing.</p></article>
+        <article><span class="step-no">03</span><div class="step-icon">↗</div><h3>Make a smarter call</h3><p>See a transparent estimate of potential savings before changing your stack.</p></article>
+      </div>
+    </section>
+
+    <section class="analyzer-section section" id="analyzer">
+      <div class="section-kicker">THE COST OPTIMIZER</div>
+      <div class="section-heading"><h2>Let's look at your<br><span>AI workload.</span></h2><p>Start with one workload. Add more lines to model different features or jobs.</p></div>
+      <div class="workspace">
+        <div class="input-panel">
+          <div class="panel-title"><div><span class="panel-step">STEP 01</span><h3>Describe your workload</h3></div><span class="live-tag"><i></i> LOCAL DEMO</span></div>
+          <label class="field-label" for="plainText">Prefer plain English?</label>
+          <textarea id="plainText" rows="3" placeholder="Example: We run a support chatbot with 30,000 requests per month. Each request uses around 2,000 input tokens and 500 output tokens."></textarea>
+          <div class="inline-actions"><button class="button secondary small" id="parseBtn">✨ Extract details</button><span class="hint">Demo parser — review all extracted values.</span></div>
+          <div class="divider"><span>OR ENTER DETAILS MANUALLY</span></div>
+          <div class="workload-list" id="workloadList"></div>
+          <button class="add-line" id="addLine">＋ Add another workload</button>
+          <div class="form-actions"><button class="button primary full" id="calculateBtn">Calculate my savings <span>→</span></button><span class="privacy-note">Your inputs are saved in this browser on this device.</span></div>
+        </div>
+        <aside class="side-note">
+          <div class="note-icon">✳</div><h3>Better economics<br>start with visibility.</h3><p>Different tasks need different levels of model capability. A classification job may not need the same model as a complex agent workflow.</p>
+          <div class="note-stat"><strong>6</strong><span>provider families<br>represented in this demo</span></div>
+          <div class="note-bottom">ESTIMATES ARE NOT A QUALITY GUARANTEE</div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="results-section section hidden" id="results">
+      <div class="results-top"><div><div class="section-kicker">YOUR OPTIMIZATION REPORT</div><h2>Your stack has<br><span>room to improve.</span></h2></div><button class="button secondary" id="shareBtn">↗ Copy report link</button></div>
+      <div class="metric-grid">
+        <article class="metric-card"><span>Current monthly spend</span><strong id="currentSpend">$0</strong><small>Based on your current model choices</small></article>
+        <article class="metric-card highlight"><span>Optimized monthly estimate</span><strong id="optimizedSpend">$0</strong><small><b id="monthlySavings">$0</b> potential monthly savings</small></article>
+        <article class="metric-card"><span>Annual savings estimate</span><strong id="annualSavings">$0</strong><small>Assuming usage stays consistent</small></article>
+      </div>
+      <div class="results-grid">
+        <div class="result-card"><div class="card-heading"><div><span class="panel-step">SAVINGS BREAKDOWN</span><h3>Where savings come from</h3></div><span class="muted-label">ESTIMATED / MONTH</span></div><div id="leverBars" class="lever-bars"></div></div>
+        <div class="result-card"><div class="card-heading"><div><span class="panel-step">RECOMMENDATIONS</span><h3>Workload by workload</h3></div></div><div id="recommendations"></div></div>
+      </div>
+      <div class="result-card breakdown-card"><div class="card-heading"><div><span class="panel-step">TRANSPARENCY FIRST</span><h3>Your workload breakdown</h3></div><button class="text-button" id="editBtn">← Edit inputs</button></div><div class="table-wrap"><table><thead><tr><th>WORKLOAD</th><th>CURRENT MODEL</th><th>RECOMMENDED</th><th>CURRENT / MO</th><th>EST. SAVINGS</th></tr></thead><tbody id="breakdownBody"></tbody></table></div></div>
+      <div class="disclaimer">This is an illustrative planning estimate, not a guarantee of equivalent output quality. Validate current provider prices and benchmark performance before changing production traffic. Model tiers and savings assumptions in this demo are simplified.</div>
+      <div class="lead-card"><div><span class="panel-step">KEEP YOUR REPORT</span><h3>Want to revisit these numbers?</h3><p>Save a copy of this demo report by entering your email. This prototype stores it only in your browser.</p></div><form id="leadForm"><input type="email" id="email" placeholder="you@company.com" required><input type="text" id="company" placeholder="Company (optional)"><button class="button primary" type="submit">Save report →</button><div id="leadMessage" class="form-message"></div></form></div>
+    </section>
+
+    <section class="method section" id="methodology">
+      <div class="section-kicker">TRANSPARENT BY DESIGN</div><div class="section-heading"><h2>Useful estimates.<br><span>Honest assumptions.</span></h2><p>Cost optimization is only useful when you understand how the estimate was made.</p></div>
+      <div class="method-grid"><div><b>01 / Token pricing</b><p>Estimated from the per-million-token rates in the demo model catalog. Replace these illustrative rates with verified official prices before production use.</p></div><div><b>02 / Model fit</b><p>Recommendations use simplified task-fit tiers for demonstration. Real deployments need benchmark evidence and evaluation on your own prompts.</p></div><div><b>03 / Pricing levers</b><p>Downgrade, caching, batch, routing, and committed-use discounts are applied in sequence to avoid adding the same savings twice.</p></div></div>
+    </section>
+  </main>
+  <footer><a class="brand" href="#"><span class="brand-mark">T</span><span>tokenwise<span class="brand-dot">.</span></span></a><span>Independent LLM cost planning prototype</span><span>© 2026 TOKENWISE</span></footer>
+  <template id="lineTemplate">
+    <div class="workload-line">
+      <div class="line-head"><span class="line-title">WORKLOAD 01</span><button type="button" class="remove-line" aria-label="Remove workload">×</button></div>
+      <div class="field-grid">
+        <label>Provider<select class="provider"></select></label>
+        <label>Model<select class="model"></select></label>
+        <label>Requests / month<input class="requests" type="number" min="1" value="30000"></label>
+        <label>Input tokens / request<input class="inputTokens" type="number" min="0" value="2000"></label>
+        <label>Output tokens / request<input class="outputTokens" type="number" min="0" value="500"></label>
+        <label>Task type<select class="task"><option>Chat</option><option>Classification / extraction</option><option>Summarisation</option><option>Code generation</option><option>RAG / Q&A</option><option>Agentic / multi-step</option></select></label>
+        <label>Quality requirement<select class="quality"><option value="frontier">Must stay frontier</option><option value="balanced" selected>Good enough is fine</option><option value="budget">Cheapest that works</option></select></label>
+        <label>Repeated input prefix <span class="label-unit">(caching)</span><div class="range-row"><input class="cache" type="range" min="0" max="90" value="30"><output>30%</output></div></label>
+        <label>Can wait up to 24h <span class="label-unit">(batch)</span><div class="range-row"><input class="batch" type="range" min="0" max="100" value="20"><output>20%</output></div></label>
+      </div>
+    </div>
+  </template>
+  <script src="app.js"></script>
+</body>
+</html>
